@@ -56,10 +56,11 @@ export default function HeroSection() {
         ))}
       </FadeIn>
 
-      <div className="overflow-hidden relative z-[5]">
+      <div className="relative z-[5]">
         <FadeIn delay={0.15} y={40} className="w-full px-4 md:px-8 mt-6 sm:mt-4 md:mt-2">
           <TextPressure
             text="Prazer, sou Andrei"
+            idle="wave"
             flex
             width
             weight
