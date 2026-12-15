@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="s1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#B5FFF3"/><stop offset="1" stop-color="#2FC8C0"/></linearGradient>
+    <linearGradient id="s2" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#8FE3FF"/><stop offset="1" stop-color="#2D5BFF"/></linearGradient>
+    <linearGradient id="s3" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#C08BFF"/><stop offset="1" stop-color="#6A2BE0"/></linearGradient>
+    <linearGradient id="s4" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#FFA3E6"/><stop offset="1" stop-color="#D03BB8"/></linearGradient>
+    <linearGradient id="side" x1="0" x2="1">
+      <stop offset="0" stop-color="#3A1AB8"/><stop offset="0.6" stop-color="#1F3FD0"/><stop offset="1" stop-color="#2A0F6B"/>
+    </linearGradient>
+    <linearGradient id="sideA" x1="0" x2="1">
+      <stop offset="0" stop-color="#1A8F9A"/><stop offset="1" stop-color="#0F5A6B"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#5B4BFF" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" transform="translate(-6,-4)">
+    <!-- main body: side along the visible front arc (60deg to 180deg) -->
+    <path d="M135,139 L135,161 A70,45 0 0 1 30,122 L30,100 A70,45 0 0 0 135,139 Z" fill="url(#side)"/>
+    <!-- cut faces exposed by the pulled-out slice -->
+    <path d="M100,100 L170,100 L170,122 L100,122 Z" fill="#1B1470"/>
+    <path d="M100,100 L135,139 L135,161 L100,122 Z" fill="#241A8F"/>
+    <!-- top slices -->
+    <path d="M100,100 L135,139 A70,45 0 0 1 31.1,107.8 Z" fill="url(#s2)"/>
+    <path d="M100,100 L31.1,107.8 A70,45 0 0 1 100,55 Z" fill="url(#s3)"/>
+    <path d="M100,100 L100,55 A70,45 0 0 1 170,100 Z" fill="url(#s4)"/>
+    <path d="M100,100 L135,139 A70,45 0 0 1 31.1,107.8 Z M100,100 L31.1,107.8 A70,45 0 0 1 100,55 Z M100,100 L100,55 A70,45 0 0 1 170,100 Z" fill="none" stroke="#EADFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <ellipse cx="82" cy="74" rx="30" ry="8" fill="#FFFFFF" fill-opacity="0.22"/>
+    <!-- pulled-out slice (0deg to 60deg) -->
+    <g transform="translate(12,8)">
+      <path d="M100,100 L135,139 L135,161 L100,122 Z" fill="#127A84"/>
+      <path d="M170,100 L170,122 A70,45 0 0 1 135,161 L135,139 A70,45 0 0 0 170,100 Z" fill="url(#sideA)"/>
+      <path d="M100,100 L170,100 A70,45 0 0 1 135,139 Z" fill="url(#s1)"/>
+      <path d="M100,100 L170,100 A70,45 0 0 1 135,139 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

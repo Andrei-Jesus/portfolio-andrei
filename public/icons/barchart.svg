@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="front" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#FF8BE0"/>
+      <stop offset="0.5" stop-color="#9B46FF"/>
+      <stop offset="1" stop-color="#3B2BD9"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#A13BD6"/>
+      <stop offset="1" stop-color="#1F157A"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#2A1A7A"/>
+      <stop offset="0.5" stop-color="#6A4BFF"/>
+      <stop offset="1" stop-color="#2A1A7A"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#C04BFF" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <g filter="url(#glow)">
+    <ellipse cx="100" cy="166" rx="84" ry="16" fill="url(#base)"/>
+    <ellipse cx="100" cy="166" rx="84" ry="16" fill="none" stroke="#D9C8FF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <g>
+      <polygon points="48,116 58,108 58,158 48,166" fill="url(#side)"/>
+      <rect x="22" y="116" width="26" height="50" rx="3" fill="url(#front)"/>
+      <polygon points="22,116 32,108 58,108 48,116" fill="#FFC2F0"/>
+    </g>
+    <g>
+      <polygon points="88,86 98,78 98,158 88,166" fill="url(#side)"/>
+      <rect x="62" y="86" width="26" height="80" rx="3" fill="url(#front)"/>
+      <polygon points="62,86 72,78 98,78 88,86" fill="#FFC2F0"/>
+    </g>
+    <g>
+      <polygon points="128,101 138,93 138,158 128,166" fill="url(#side)"/>
+      <rect x="102" y="101" width="26" height="65" rx="3" fill="url(#front)"/>
+      <polygon points="102,101 112,93 138,93 128,101" fill="#FFC2F0"/>
+    </g>
+    <g>
+      <polygon points="168,56 178,48 178,158 168,166" fill="url(#side)"/>
+      <rect x="142" y="56" width="26" height="110" rx="3" fill="url(#front)"/>
+      <polygon points="142,56 152,48 178,48 168,56" fill="#FFC2F0"/>
+    </g>
+    <polyline points="35,98 75,68 115,84 160,34" fill="none" stroke="#7CFFEA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#7CFFEA" stroke-width="3">
+      <circle cx="35" cy="98" r="5"/><circle cx="75" cy="68" r="5"/><circle cx="115" cy="84" r="5"/><circle cx="160" cy="34" r="6"/>
+    </g>
+  </g>
+</svg>
