@@ -1,4 +1,7 @@
 {
+  "installCommand": "unset NPM_CONFIG_CACHE_DIR npm_config_cache_dir; npm install",
+  "buildCommand": "unset NPM_CONFIG_CACHE_DIR npm_config_cache_dir; npm run build",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/(.*)",
